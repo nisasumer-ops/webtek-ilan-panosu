@@ -1,0 +1,70 @@
+:root {
+  --ton: 28;
+  --ana: hsl(var(--ton) 60% 35%);
+  --acik-ton: hsl(var(--ton) 55% 96%);
+  --metin: #1f2933;
+  --zemin: #ffffff;
+  --sinir: #d9e2ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--metin);
+  background: var(--zemin);
+  line-height: 1.5;
+}
+
+header,
+main,
+footer {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+header h1,
+h2 {
+  color: var(--ana);
+}
+
+nav a {
+  color: var(--ana);
+  margin-right: 1rem;
+  font-weight: 600;
+}
+
+button {
+  background: var(--ana);
+  color: #ffffff;
+  border: none;
+  padding: 0.55rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#ilanlar {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  #ilanlar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+#ilanlar li {
+  border: 1px solid var(--sinir);
+  background: var(--acik-ton);
+  border-radius: 8px;
+  padding: 1rem;
+}
