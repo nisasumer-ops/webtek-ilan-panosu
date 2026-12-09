@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "pozisyon": "Ön Yüz Geliştirici Stajyeri",
+    "firma": "BulutKuzey Yazılım",
+    "alan": "on-yuz",
+    "sehir": "Sakarya"
+  },
+  {
+    "id": 2,
+    "pozisyon": "Arka Uç Stajyeri",
+    "firma": "VadiSistem Teknoloji",
+    "alan": "arka-uc",
+    "sehir": "İstanbul"
+  },
+  {
+    "id": 3,
+    "pozisyon": "Veri Analizi Stajyeri",
+    "firma": "MaviLiman Veri",
+    "alan": "veri",
+    "sehir": "Ankara"
+  },
+  {
+    "id": 4,
+    "pozisyon": "Sistem ve Ağ Destek Stajyeri",
+    "firma": "PoyrazAltyapı A.Ş.",
+    "alan": "sistem",
+    "sehir": "Kocaeli"
+  },
+  {
+    "id": 5,
+    "pozisyon": "Junior Arayüz Geliştirici",
+    "firma": "KıyıDijital Stüdyo",
+    "alan": "on-yuz",
+    "sehir": "İzmir"
+  },
+  {
+    "id": 6,
+    "pozisyon": "Servis Geliştirme Stajyeri",
+    "firma": " DorukKod Bilişim",
+    "alan": "arka-uc",
+    "sehir": "Bursa"
+  },
+  {
+    "id": 7,
+    "pozisyon": "İş Zekâsı Stajyeri",
+    "firma": "EgeMetrik Araştırma",
+    "alan": "veri",
+    "sehir": "İstanbul"
+  },
+  {
+    "id": 8,
+    "pozisyon": "Bulut Sistemleri Stajyeri",
+    "firma": "ZirveBulut Çözümleri",
+    "alan": "sistem",
+    "sehir": "Ankara"
+  },
+  {
+    "id": 9,
+    "pozisyon": "Stajyer Web Arayüz Uzmanı",
+    "firma": "BozkırEtkileşim",
+    "alan": "on-yuz",
+    "sehir": "Sakarya"
+  },
+  {
+    "id": 10,
+    "pozisyon": "Veri Mühendisliği Stajyeri",
+    "firma": "RüzgarVeri Laboratuvarı",
+    "alan": "veri",
+    "sehir": "İstanbul"
+  }
+]
